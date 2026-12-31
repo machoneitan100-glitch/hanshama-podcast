@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>הנשמה יודעת את הדרך-הרבנית חנה רות אברהם</title>
+  <link>https://machoneitan100-glitch.github.io/hanshama-podcast/</link>
+  <atom:link href="https://machoneitan100-glitch.github.io/hanshama-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>מידי יום ראשון עם הרבנית חנה רות אברהם</description>
+  <language>he</language>
+  <itunes:author>מכון איתן</itunes:author>
+  <itunes:owner><itunes:name>מכון איתן</itunes:name><itunes:email>machoneitan100@gmail.com</itunes:email></itunes:owner>
+  <itunes:image href="https://machoneitan100-glitch.github.io/hanshama-podcast/cover.jpg"/>
+  <image><url>https://machoneitan100-glitch.github.io/hanshama-podcast/cover.jpg</url><title>הנשמה יודעת את הדרך-הרבנית חנה רות אברהם</title><link>https://machoneitan100-glitch.github.io/hanshama-podcast/</link></image>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Judaism"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+    <title>הנשמה יודעת את הדרך | הרבנית חנה רות אברהם | חלק 23</title>
+    <description>מידי יום ראשון עם הרבנית חנה רות אברהם</description>
+    <guid isPermaLink="false">c5da5ad4-2d8a-4ad2-ab16-0c00b9178981</guid>
+    <pubDate>Mon, 21 Dec 2026 12:16:13 +0000</pubDate>
+    <enclosure url="https://machoneitan100-glitch.github.io/hanshama-podcast/audio/part-23.mp3" length="29747530" type="audio/mpeg"/>
+    <itunes:duration>01:22:37</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>הנשמה יודעת את הדרך | הרבנית חנה רות אברהם | חלק 22</title>
+    <description>מידי יום ראשון עם הרבנית חנה רות אברהם</description>
+    <guid isPermaLink="false">17a2095f-e087-430b-964c-7789505bb692</guid>
+    <pubDate>Mon, 14 Dec 2026 10:41:54 +0000</pubDate>
+    <enclosure url="https://machoneitan100-glitch.github.io/hanshama-podcast/audio/part-22.mp3" length="27375664" type="audio/mpeg"/>
+    <itunes:duration>01:16:02</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>הנשמה יודעת את הדרך | הרבנית חנה רות אברהם | חלק 21</title>
+    <description>מידי יום ראשון עם הרבנית חנה רות אברהם</description>
+    <guid isPermaLink="false">5525d209-2ab1-4dfa-872a-19d36ee0bea0</guid>
+    <pubDate>Mon, 14 Dec 2026 08:46:38 +0000</pubDate>
+    <enclosure url="https://machoneitan100-glitch.github.io/hanshama-podcast/audio/part-21.mp3" length="21283230" type="audio/mpeg"/>
+    <itunes:duration>00:59:07</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+</channel>
+</rss>
